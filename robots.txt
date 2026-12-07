@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fremukaz.github.io/Fremukaz/sitemap.xml

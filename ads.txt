@@ -1,0 +1,2 @@
+# A remplir après l'approbation Google AdSense, avec la ligne fournie par Google, par exemple :
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
